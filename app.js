@@ -25,7 +25,7 @@ let text = ['Built Wicket longer admire do barton vanity itself do in it.' , 'En
 let bestservices = document.getElementById('bestservices')
 for (let i = 0; i < img.length; i++) {
     bestservices.innerHTML += `
-              <div  data-aos="fade-up"   data-aos-duration="2000" data-aos-anchor-placement="bottom-bottom" class=" relative   h-[300px] group ">
+              <div  data-aos="fade-up"   data-aos-duration="1500" data-aos-anchor-placement="bottom-bottom" class=" relative   h-[300px] group ">
                 <p  class=" absolute bottom-[55px] left-[20px] group-hover:bottom-[10px] group-hover:left-[-30px] -z-10 bg-[#d5654d] h-[70px] w-[70px] rounded-tl-[25px] rounded-br-[10px] duration-300"></p>
                 <div class="z-10 bg-white w-[270px] h-[250px] rounded-[30px] flex flex-col justify-center items-center text-center hover:shadow-[0_0_25px_#cccbcb] duration-300 ease-in-out">
                 <img src="${img[i]}" alt="icon1"/>
