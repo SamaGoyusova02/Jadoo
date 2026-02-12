@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="src/font.css">
+    <link rel="stylesheet" href="src/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link
+    href="https://cdn.jsdelivr.net/npm/@hellouxpavel/cssanimation@latest/dist/cssanimation.min.css"
+    rel="stylesheet"/>
+  <link
+    href="https://cdn.jsdelivr.net/npm/@hellouxpavel/cssanimation@latest/dist/cssanimation-utility.min.css"
+    rel="stylesheet"/>
+</head>
+<body>
+    <header >
+       <div class="headerbg">
+        <!--Menubar-->
+        <div id="menubar"  class="hidden w-full h-[400px] bg-[#f0f4f9] fixed z-50 duration-300 ease-in-out cssanimation ca__fx-clipGridReveal">
+             <div class="flex justify-between px-5 items-center h-[80px] mt-3 z-5 fixed w-full">
+            <img src="img/logo.svg" alt="logo"/>
+            <p onclick="closemenu()" class="border flex justify-center items-center px-2.5 border-[#e5d8c4] py-1.5"><i class="fa-solid fa-bars text-2xl"></i></p>
+        </div>
+            <ul class="flex flex-col gap-3 mt-[110px] pl-9 ">
+                <li class="font-[Poppins] font-[500] hover:text-[#f1a501] duration-200 ease-in-out">Service</li>
+                <li class="font-[Poppins] font-[500] hover:text-[#f1a501] duration-200 ease-in-out">Destination</li>
+                <li  class="font-[Poppins] font-[500] hover:text-[#f1a501] duration-200 ease-in-out">Booking</li>
+                <li  class="font-[Poppins] font-[500] hover:text-[#f1a501] duration-200 ease-in-out">Testimonial</li>
+                <li  class="font-[Poppins] font-[500] hover:text-[#f1a501] duration-200 ease-in-out">Login</li>
+                <li class="border w-[80px] flex justify-center items-center py-1 font-[Poppins] font-[500] hover:text-[#f1a501] duration-200 ease-in-out hover:bg-black duration-200 ease-linear hover:text-white"><p>Sign Up</p></li>
+                <li  class="font-[Poppins] font-[550] pb-7 hover:text-[#f1a501] duration-200 ease-in-out">EN ˇ</li>
+            </ul>
+        </div>
+         <!--Mobil header-->
+        <div class=" md:hidden lg:hidden flex justify-between px-5 items-center h-[80px]  z-5 fixed w-full backdrop-blur-md">
+            <img src="img/logo.svg" alt="logo"/>
+            <p onclick="openmenu()" class="border flex justify-center items-center px-2.5 border-[#e5d8c4] py-1.5"><i class="fa-solid fa-bars text-2xl"></i></p>
+        </div>
+
+        <!--Desktop header-->
+        <div class=" hidden md:flex lg:flex justify-between px-[100px] items-center h-[80px] backdrop-blur-md w-full fixed z-15">
+            <img src="img/logo.svg" alt="logo"/>
+            <ul class="flex gap-17">
+                <li class="font-[Poppins] font-[500] hover:text-[#f1a501] duration-200 ease-in-out">Service</li>
+                <li class="font-[Poppins] font-[500] hover:text-[#f1a501] duration-200 ease-in-out">Destination</li>
+                <li class="font-[Poppins] font-[500] hover:text-[#f1a501] duration-200 ease-in-out">Booking </li>
+                <li class="font-[Poppins] font-[500] hover:text-[#f1a501] duration-200 ease-in-out">Testimonial</li>
+                <li class="font-[Poppins] font-[500] hover:text-[#f1a501] duration-200 ease-in-out">Login</li>
+                <li><p class="border w-[90px] flex justify-center items-center py-1 font-[Poppins] font-[500] hover:text-[#f1a501] duration-200 ease-in-out hover:bg-black duration-200 ease-linear hover:text-white hover:border-black rounded-[5px]">Sign Up</p></li>
+                <li class="font-[Poppins] font-[500] hover:text-[#f1a501] duration-200 ease-in-out"><p onclick="dropdown()">EN ˇ
+                    <div id="indropdown" class=" cssanimation ca__fx-clipVerticalSplitIn hidden bg-white fixed w-[130px] h-[70px] flex flex-col mt-5 right-[80px] pt-2 rounded-[10px]  pl-5">
+                        <div>EN</div>
+                        <div>BN</div>
+                    </div>
+                </p></li>
+            </ul>
+        </div>
+
+            <div class="flex flex-col lg:flex-row justify-between lg:px-[100px] items-center ">
+                <div class="order-1 md:-order-1 lg:-order-1 px-3 lg:px-0">
+                    <p class="text-[#df6951] text-[1.4em] lg:text-[1.3em] font-[700] mt-10 lg:mt-0 text-center lg:text-start ">Best Destinations around the world</p>
+                    <p class="text-[2.8em] text-center md:text-[3.2em] lg:text-[5em] lg:w-[70%] text-[#181e4b] font-[600] font-[Volkhov] mt-2 lg:text-start">Travel, <span><span class="relative">enjoy <img class="absolute right-0 bottom-0 -z-20 " src="img/shape (1).svg" alt="shape"/></span> </span>and live a new and full life</p>
+                    <p class="text-[#5e6282] font-[500]  font-[Poppins] text-center lg:w-[50%] lg:text-start">Built Wicket longer admire do barton vanity itself do in it. Preferred to sportsmen it engrossed listening. Park gate sell they west hard for the.</p>
+                    <div class="mt-8 lg:mt-5 flex flex-col lg:flex-row justify-center items-center lg:justify-start lg:items-start gap-7">
+                        <button class="bg-[#f1a501] text-white w-[160px] h-[50px] flex justify-center items-center rounded-[10px] text-[1.2em] hover:bg-[#cd8c01] duration-300 ease-in-out shadow-[0_0_20px_#fef3df]">Find out more</button>
+                        <div class="flex gap-3 items-center justify-center ">
+                            <div class="bg-[#df6951] w-[50px] h-[50px] rounded-[50%] flex justify-center items-center hover:bg-[#be5945] duration-300 ease-in-out shadow-[0_0_20px_#f8e0dc]"><img src="img/play.svg" alt="play"/></div>
+                            <p class="text-[#5e6282] font-[Poppins] font-[500]">Play Demo</p>
+                        </div>
+                    </div>
+                </div>
+                <div  class=" w-[95%] md:w-full lg:w-[77%] -order-1 md:order-1 lg:order-1 mt-[140px]"><img src="img/hero-img.png" alt="hero-img"/></div>
+            </div>
+
+       </div>
+    </header>
+
+    <main class="pt-[1200px] lg:pt-[850px]">
+        <div class="flex items-center justify-center lg:justify-end lg:items-center lg:gap-[270px] lg:pr-[100px]">
+            <div class="text-center">
+                <p class="text-[#5e6282] text-[1.2em] lg:text-[1.3em] font-[550] font-[Poppins] ">CATEGORY</p>
+                <p class="text-[#14183e] text-3xl px-5 lg:px-0 lg:text-5xl font-[Volkhov] font-[600]">We Offer Best Services</p>
+            </div>
+            <div class="hidden md:block lg:block"><img src="img/shape.svg" alt="shape"/></div>
+        </div>
+        <!--best services-->
+        <div id="bestservices" class="flex flex-col lg:flex-row   justify-center items-center mt-10 lg:mt-2 gap-5 lg:gap-10">
+            
+        </div>
+        <!--Top Selling-->
+        <div class="flex flex-col gap-2 justify-center items-center text-center flex-wrap lg:mt-5">
+            <p class="text-[#5e6282]  text-xl lg:text-2xl font-[550] font-[Poppins]">Top Selling</p>
+            <p class="text-4xl lg:text-5xl font-[550] text-[#14183e] font-[Volkhov]">Top Destinations</p>
+        </div>
+        <div id="topselling" class="flex flex-col lg:flex-row flex-wrap gap-8 justify-center items-center mt-13">
+            
+        </div>
+        <!--Easy Steps-->
+        <div class="um flex flex-col lg:flex-row justify-center lg:justify-between items-center lg:px-[100px] mt-15 px-2">
+            <div class="flex flex-col gap-3">
+                <p class="text-[#5e6282] text-xl font-[500] font-[Poppins] " >Easy and Fast</p>
+                <p class="text-[#14183e] font-[600] font-[Volkhov] text-3xl lg:text-5xl lg:w-[70%]">Book Your Next Trip In 3 Easy Steps</p>
+               
+                <div  data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1000" class="flex gap-4 items-center mt-7 ">
+                <div class="bg-[#f1a501] shrink-0 w-[50px] h-[50px] flex justify-center items-center rounded-[10px]">
+                    <img src="https://themewagon.github.io/jadoo/v1.0.0/assets/img/steps/selection.svg" alt=""/>
+                </div>
+                <div>
+                    <p class="text-[#5e6282] font-[500] text-xl font-[Poppins]">Choose Destination</p>
+                    <p class=" lg:w-[60%] text-[#5e6282] font-[Poppins]">Choose your favourite place. No matter where you travel inside the World.</p>
+                </div>
+                </div>
+
+                  <div  data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1500" class="flex gap-4 items-center mt-4">
+                <div class="bg-[#df6951] shrink-0 w-[50px] h-[50px] flex justify-center items-center rounded-[10px]">
+                    <img src="https://themewagon.github.io/jadoo/v1.0.0/assets/img/steps/water-sport.svg" alt=""/>
+                </div>
+                <div>
+                    <p class="text-[#5e6282] font-[500] text-xl font-[Poppins]">Make Payment</p>
+                    <p class="lg:w-[60%] text-[#5e6282] font-[Poppins]">After find your perfect spot, make your payment and get ready to travel.</p>
+                </div>
+                </div>
+
+                  <div  data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1500" class="flex gap-4 items-center mt-4">
+                <div class="bg-[#006380] shrink-0 w-[50px] h-[50px] flex justify-center items-center rounded-[10px]">
+                    <img src="https://themewagon.github.io/jadoo/v1.0.0/assets/img/steps/taxi.svg" alt=""/>
+                </div>
+                <div>
+                    <p class="text-[#5e6282] font-[500] text-xl font-[Poppins]">Reach Airport on Selected Date</p>
+                    <p class="lg:w-[60%] text-[#5e6282] font-[Poppins]">Lastly, you have to arrive at the airport on time and enjoy the vacation.</p>
+                </div>
+                </div>
+            </div>
+            
+             
+
+                <div class="bg-white w-[340px] h-[390px] z-3 mt-[80px] flex flex-col rounded-[25px] shadow-[0_0_25px_#cccbcb] " data-aos="zoom-in"  data-aos-duration="2000" >
+                    <img class="p-5 rounded-[35px]"  src="img/booking-img.jpg" alt="booking-img"/>
+                    <p class="pl-5 text-[#14183e] font-[500] font-[Poppins] text-xl">Trip To Greece</p>
+                    <p class="pl-5 text-[#5e6282] font-[400] font-[Poppins] mt-1">14-29 June | by Robbin joseph</p>
+                    <div class="flex gap-2 pl-5 pt-5">
+                        <p class="bg-[#eeeeee] h-[40px] w-[40px] flex justify-center items-center rounded-[50%] duration-300 ease-in-out hover:-translate-y-2"><img src="https://themewagon.github.io/jadoo/v1.0.0/assets/img/steps/leaf.svg" alt=""/></p>
+                        <p class="bg-[#eeeeee] h-[40px] w-[40px] flex justify-center items-center rounded-[50%] duration-300 ease-in-out hover:-translate-y-2"><img src="https://themewagon.github.io/jadoo/v1.0.0/assets/img/steps/map.svg" alt=""/></p>
+                        <p class="bg-[#eeeeee] h-[40px] w-[40px] flex justify-center items-center rounded-[50%] duration-300 ease-in-out hover:-translate-y-2"> <img src="https://themewagon.github.io/jadoo/v1.0.0/assets/img/steps/send.svg" alt=""/></p>
+                    </div>
+                    <div class="flex justify-between px-5 items-center pt-10">
+                        <div class="flex gap-3  items-center ">
+                            <img src="https://themewagon.github.io/jadoo/v1.0.0/assets/img/steps/building.svg" alt=""/>
+                            <p class="text-[#5e6282] font-[Poppins] font-[400]">24 people going</p>
+                        </div>
+                        <div><img src="https://themewagon.github.io/jadoo/v1.0.0/assets/img/steps/heart.svg" alt=""/></div>
+                    </div>
+                </div>
+            
+        </div>
+        <!--testimonals-->
+        <div class="ummm flex flex-col lg:flex-row justify-center lg:justify-between items-center lg:px-[100px] mt-14">
+            <div class="text-center lg:text-start">
+                <p class="text-[#5e6282] font-[550] font-[Poppins] text-xl">Testimonials</p>
+                <p class="lg:text-5xl text-4xl font-[Volkhov] font-[550] text-[#14183e] lg:w-[60%] pt-2">What People Say About Us.</p>
+            </div>
+            <div class="h-[200px] w-[300px] lg:w-[500px] mb-20">
+                 <swiper-container class="mySwiper mt-6" direction="vertical" pagination="true" pagination-clickable="true" autoplay="true" >
+                    <swiper-slide>
+                        <div class="bg-white  w-full h-full flex flex-col  items-start shadow-[0_0_25px_#ededed] px-3 pt-14 ">
+                            <p class="text-start pt-3 text-[#5e6282] font-[Poppins] text-[.9em]">"Jadoo is recognized as one of the finest travel agency in the world. When it came to planning a trip, I found them to be dependable."</p>
+                            <p class="pt-2 text-[#5e6282] font-[Poppins] font-[550] text-[1em]">Kelly Willium</p>
+                            <p class="text-[#5e6282] font-[Poppins] text-[.8em]">Khulna, Bangladesh</p>
+                        </div>
+                          <div class="absolute top-[5px] left-[5px] w-[60px] ">
+                            <img  src="https://themewagon.github.io/jadoo/v1.0.0/assets/img/testimonial/author2.png" alt=""/>
+                            </div>
+                    </swiper-slide>
+                    <swiper-slide>
+                          <div class="bg-white  w-full h-full flex flex-col  items-start shadow-[0_0_25px_#ededed] px-3 pt-14 ">
+                            <p class="text-start pt-3 text-[#5e6282] font-[Poppins] text-[.9em]">"Jadoo is recognized as one of the finest travel agency in the world. When it came to planning a trip, I found them to be dependable."</p>
+                            <p class="pt-2 text-[#5e6282] font-[Poppins] font-[550] text-[1em]">Kelly Willium</p>
+                            <p class="text-[#5e6282] font-[Poppins] text-[.8em]">Khulna, Bangladesh</p>
+                        </div>
+                          <div class="absolute top-[5px] left-[5px] w-[60px] ">
+                            <img  src="https://themewagon.github.io/jadoo/v1.0.0/assets/img/testimonial/author.png" alt=""/>
+                            </div>
+                    </swiper-slide>
+                    <swiper-slide>
+                          <div class="bg-white  w-full h-full flex flex-col  items-start shadow-[0_0_25px_#ededed] px-3 pt-14 ">
+                            <p class="text-start pt-3 text-[#5e6282] font-[Poppins] text-[.9em]">"Jadoo is recognized as one of the finest travel agency in the world. When it came to planning a trip, I found them to be dependable."</p>
+                            <p class="pt-2 text-[#5e6282] font-[Poppins] font-[550] text-[1em]">Kelly Willium</p>
+                            <p class="text-[#5e6282] font-[Poppins] text-[.8em]">Khulna, Bangladesh</p>
+                        </div>
+                          <div class="absolute top-[5px] left-[5px] w-[60px] ">
+                            <img  src="https://themewagon.github.io/jadoo/v1.0.0/assets/img/testimonial/author3.png" alt=""/>
+                            </div>
+                    </swiper-slide>
+                </swiper-container>
+            </div>
+        </div>
+        <!--stars-->
+        <div id="stars" class="flex flex-wrap gap-5 justify-center lg:justify-evenly px-3 lg:px-0">
+         
+        </div>
+        <!--subscribe-->
+        <div class="relative bg-[#f9f6fd] w-[90%] lg:h-[380px] mx-auto rounded-tl-[110px] rounded-bl-[40px] rounded-br-[40px] rounded-tr-[70px] mt-10 py-10 lg:py-0">
+           <div class="flex justify-between px-4 items-center">
+            <div><img src="img/sh2.png" alt="sh2"/></div>
+            <div>
+                <p class="text-[#5e6282] text-[1.4em] lg:text-[1.7em] lg:w-[90%]  font-[550] font-[Poppins] lg:text-center lg:pt-[100px]">Subscribe to get information, latest news and other interesting offers about Cobham</p>
+                <div class="flex flex-col lg:flex-row  gap-4 justify-center items-center mt-10">
+                    <input class="bg-white lg:w-[400px] h-[50px] pl-3 rounded-[15px]" type="email" placeholder=" Enter email"/>
+                    <button class="h-[50px] lg:w-[140px] px-3 lg:px-0 bg-[#ff8069] flex justify-center items-center  font-[500] font-[Poppins] text-white rounded-[15px] ">Subscribe</button>
+                </div>
+            </div>
+            <div><img src="img/sh1.png" alt="sh1"></div>
+           </div> 
+           <div class="bg-[#6a5ee9] h-[60px] w-[60px] rounded-[50%] absolute right-0 top-0"><img src="https://themewagon.github.io/jadoo/v1.0.0/assets/img/cta/send.png" alt=""/></div>
+        </div>
+    </main>
+    <footer>
+        <div class="umm flex flex-col lg:flex-row justify-start lg:justify-evenly mt-20 items-start mb-16 pl-5 lg:pl-0">
+            <div class="lg:w-[20%]">
+                <img src="img/logo2.svg" alt="logo2"/>
+                <p class="text-[#5e6282] font-[Poppins] font-[450]  mt-6 pr-5 lg:pr-0">Book your trip in minute, get full Control for much longer.</p>
+            </div>
+
+            <div class="flex flex-col gap-2 mt-5 lg:mt-0">
+                <p class="text-[#080809] font-[Poppins] font-[600] text-[1.3em]">Company</p>
+                <p class="text-[#6e728f] font-[500] text-[1.2em] hover:text-[#f1a501] duration-300 ease-linear mt-1">About</p>
+                <p class="text-[#6e728f] font-[500] text-[1.2em] hover:text-[#f1a501] duration-300 ease-linear">Careers</p>
+                <p class="text-[#6e728f] font-[500] text-[1.2em] hover:text-[#f1a501] duration-300 ease-linear">Mobile</p>
+            </div>
+
+            <div class="flex flex-col gap-2 mt-5 lg:mt-0">
+                <p class="text-[#080809] font-[Poppins] font-[600] text-[1.3em]">Contact</p>
+                <p class="text-[#6e728f] font-[500] text-[1.2em] hover:text-[#f1a501] duration-300 ease-linear mt-1">Help/FAQ</p>
+                <p class="text-[#6e728f] font-[500] text-[1.2em] hover:text-[#f1a501] duration-300 ease-linear">Press</p>
+                <p class="text-[#6e728f] font-[500] text-[1.2em] hover:text-[#f1a501] duration-300 ease-linear">Affiliate</p>
+            </div>
+
+            <div class="flex flex-col gap-2 mt-5 lg:mt-0">
+                <p class="text-[#080809] font-[Poppins] font-[600] text-[1.3em]">More</p>
+                <p class="text-[#6e728f] font-[500] text-[1.2em] hover:text-[#f1a501] duration-300 ease-linear mt-1">Airlinefees</p>
+                <p class="text-[#6e728f] font-[500] text-[1.2em] hover:text-[#f1a501] duration-300 ease-linear">Airline</p>
+                <p class="text-[#6e728f] font-[500] text-[1.2em] hover:text-[#f1a501] duration-300 ease-linear">Low fare tips</p>
+            </div>
+
+            <div class="flex flex-col gap-2 mt-8 lg:mt-0">
+                <div class="flex gap-5">
+                    <p class="w-[40px] h-[40px] rounded-[50%] shadow-[0_0_20px_#cccbcb] flex justify-center items-center hover:bg-black hover:text-white hover:-translate-y-2 duration-300 ease-in-out"><i class="fa-brands fa-facebook-f"></i></p>
+                    <p class="w-[40px] h-[40px] rounded-[50%] shadow-[0_0_20px_#cccbcb] flex justify-center items-center hover:bg-black hover:text-white hover:-translate-y-2 duration-300 ease-in-out"><i class="fa-brands fa-instagram"></i></p>
+                    <p class="w-[40px] h-[40px] rounded-[50%] shadow-[0_0_20px_#cccbcb] flex justify-center items-center hover:bg-black hover:text-white hover:-translate-y-2 duration-300 ease-in-out"><i class="fa-brands fa-twitter"></i></p>
+                </div>
+                <p class="text-[#6e728f] font-[500] font-[Poppins] text-xl mt-2">Discover our app</p>
+                <div class="flex gap-5 mt-2">
+                    <img src="img/play-store.png" alt="play-store"/>
+                    <img src="img/apple-store.png" alt="apple-store"/>
+                </div>
+            </div>
+        </div>
+        <div class="h-[60px]">
+            <p class="text-[#5e6282] text-center font-[500] font-[Poppins]">All rights reserved@jadoo.co</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+    AOS.init();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-element-bundle.min.js"></script>
+</body>
+</html>
